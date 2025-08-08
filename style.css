@@ -1,0 +1,29 @@
+body {
+    padding: 0;
+    margin: 20;
+}
+
+nav {
+    width: 100%;
+    height: 100%;
+    background-color:rgb(10, 10, 73)
+}
+nav a { 
+    float: right;
+    margin: 20px;
+    color: rgb(255, 254, 254);
+    text-decoration:none;
+    font-size: 20px;
+
+}
+nav a:hover{
+    color: yellowgreen;
+    background-color: darkorange;
+    height: 50%;
+}
+  nav img{
+    margin: 0px 10px 5px 20px;
+    height: 80px
+  }  
+
+
